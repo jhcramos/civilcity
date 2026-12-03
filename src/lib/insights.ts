@@ -15891,6 +15891,23 @@ export const blogPosts: BlogPost[] = [
         ]
       },
       {
+        "heading": "The outlet decision should lead the drainage scope",
+        "body": [
+          "Before asking for a detailed drainage design, define the outlet decision the project must make. Is the question whether a purchase is sensible, whether a concept can support a development application, or how approved works should be built? The evidence and deliverable are different at each stage.",
+          "For example, a mapped drain may be enough to flag an investigation, but it does not establish invert level, available capacity, ownership, connection conditions or a right to cross private land. A preliminary review should identify those gaps and compare credible alternatives. Detailed design is then more useful because it is based on a defined layout, levels, catchments and discharge pathway rather than a placeholder outlet.",
+          "This sequencing matters on Sunshine Coast infill and sloping sites. If the outlet is controlling, it should be tested before the architect fixes building pads, driveway grades, retaining or basement and detention space. Otherwise the drainage solution can become a late redesign of the whole site."
+        ],
+        "table": {
+          "columns": ["Project stage", "Question to answer", "Minimum useful evidence"],
+          "rows": [
+            ["Site or purchase screening", "Is there a credible drainage route for the intended outcome?", "Title, mapping, feature levels, visible assets, overland-flow clues and an indicative concept."],
+            ["Planning or development application", "Can the proposed layout demonstrate a defensible stormwater strategy?", "Proposed levels, catchment assumptions, impervious area, outlet constraints and the applicable Council requirements."],
+            ["Operational works and construction", "Can the defined drainage system be documented, built and checked?", "Coordinated drawings, calculations, survey, services, structures, access for maintenance and approval conditions."],
+            ["Closeout or variation", "Do the constructed works match the approved drainage outcome?", "As-constructed levels, inspection evidence, approved drawings, variations and authority acceptance requirements."]
+          ]
+        }
+      },
+      {
         "heading": "Choose the stormwater question before choosing the deliverable",
         "body": [
           "The same address can require different stormwater work at different project stages. A buyer may need to know whether a credible discharge path exists. A planner may need a concept response to a development application. A civil contractor may need a review of constructed levels or a field change. Calling all three requests a ‘stormwater design’ hides the decision, the evidence and the limits of the fee.",
@@ -16030,7 +16047,7 @@ export const blogPosts: BlogPost[] = [
         ]
       }
     ],
-    "updatedDate": "2026-11-24",
+    "updatedDate": "2026-12-04",
     "serviceSlug": "stormwater-drainage-design",
     "cta": {
       "label": "Stormwater and drainage design",
