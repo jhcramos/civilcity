@@ -1438,6 +1438,23 @@ export const blogPosts: BlogPost[] = [
       }
     },
     {
+      "heading": "How to price an unknown civil item without fooling yourself",
+      "body": [
+        "Do not bury an unresolved civil constraint in a single contingency percentage. Classify it by decision impact: a known scope item can be allowed for; a probable item needs a provisional allowance and a defined investigation; an unknown that could remove a dwelling or change the discharge route should be treated as a feasibility hold point.",
+        "For each item, record the current evidence, the assumption used in the feasibility model, the consequence if it fails, the next investigation and the person responsible. That makes the model auditable when the survey, authority response or concept changes. It also tells the developer whether the next spend should be a focused civil review, a service enquiry, geotechnical advice, a revised layout or no further work.",
+        "Council planning and Development.i information can establish the planning and approval context, but it does not turn an untested concept into a construction allowance. Water and sewer servicing should be checked through the relevant authority process, with Unitywater treated as a separate workstream rather than an assumption inherited from the planning sketch."
+      ],
+      "table": {
+        "columns": ["Evidence state", "Feasibility treatment", "Decision gate"],
+        "rows": [
+          ["Confirmed by current survey, approval or authority information", "Include the defined scope and document its limits", "Proceed, subject to normal design development"],
+          ["Plausible but not tested", "Use a provisional allowance and name the investigation", "Do not freeze the layout around it"],
+          ["Could remove yield or require off-site work", "Keep the outcome unresolved; do not model it as routine", "Resolve before purchase, lodgement or detailed design"],
+          ["Outside civil scope", "Identify the required planner, geotechnical, traffic, survey or authority input", "Assign an owner and date rather than assuming it is covered"]
+        ]
+      }
+    },
+    {
       "heading": "Example: allow for civil work outside the building footprint",
       "body": [
         "Consider a sloping Buderim infill site where a concept shows six townhouses, a narrow shared driveway and parking occupying most of the frontage. The first feasibility drawing has no confirmed stormwater outlet and assumes a small retaining wall at the rear boundary.",
@@ -1520,7 +1537,7 @@ export const blogPosts: BlogPost[] = [
     "subdivision-feasibility-checklist-for-sunshine-coast-property-buyers",
     "before-you-buy-a-development-site-civil-engineering-checks-that-matter"
   ],
-  "updatedDate": "2026-10-20"
+  "updatedDate": "2026-12-22"
 },
 {
   "slug": "what-to-ask-a-civil-engineer-before-signing-a-land-contract-sunshine-coast",
