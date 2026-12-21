@@ -19342,7 +19342,6 @@ export const blogPosts: BlogPost[] = [
     "cta": { "label": "Review a civil change before it spreads", "body": "Send CivilCity the approved package, current survey and revised concept so access, levels, drainage, services and approval interfaces are checked together." },
     "relatedSlugs": ["sunshine-coast-civil-feasibility-brief-before-pre-lodgement", "how-to-avoid-redesign-between-rol-approval-and-operational-works-sunshine-coast", "civil-design-handover-before-tender-sunshine-coast-development"]
   },
-  }
   {
     "slug": "what-civil-drawings-are-usually-needed-after-a-subdivision-approval",
     "title": "What civil drawings are usually needed after a subdivision approval",
